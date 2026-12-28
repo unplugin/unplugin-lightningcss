@@ -72,7 +72,7 @@
     "bumpp": "^12.0.0",
     "eslint": "^10.7.0",
     "prettier": "^3.9.6",
-    "rollup": "^4.62.2",
+    "rollup": "^5.0.0",
     "rollup-plugin-css-only": "^4.5.5",
     "tsdown": "^0.22.13",
     "tsdown-preset-sxzz": "^0.6.0",
